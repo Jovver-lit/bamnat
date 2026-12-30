@@ -35,7 +35,7 @@ input[type=date]{font:inherit;min-height:44px;padding:6px 10px;border:1px solid 
 .d.r u{color:var(--red)}.d u{text-decoration:none;display:block;background:#fffc;color:var(--ink);border-radius:4px;margin:0 3px}.d.t u{color:var(--blue)}
 .promo{background:var(--soft)}
 .promo .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:center;max-width:1080px;margin:auto;padding:34px 16px}
-.promo img{width:100%;border-radius:14px;display:block}
+.promo img{width:100%;height:auto;border-radius:14px;display:block}
 ul{padding-left:20px;margin:8px 0 16px}
 .scroll{overflow-x:auto}
 table{border-collapse:collapse;font-size:14px;min-width:760px}th,td{padding:5px 4px;border-bottom:1px solid var(--line);text-align:center;white-space:nowrap}td:first-child,th:first-child{text-align:left;padding-right:12px}td span{display:inline-block;border-radius:6px;padding:1px 7px;font-weight:600}
