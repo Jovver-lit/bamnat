@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jovver-lit.github.io/bamnat/sitemap.xml
